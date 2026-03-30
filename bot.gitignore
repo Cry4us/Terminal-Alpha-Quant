@@ -1,0 +1,13 @@
+# Local Database
+*.db
+*.sqlite3
+
+# Python execution files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment/OS files
+.env
+.DS_Store
+.venv/

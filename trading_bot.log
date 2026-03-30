@@ -1,0 +1,12 @@
+2026-03-13 14:41:50,519 - INFO - Sending order request
+2026-03-13 14:41:50,519 - INFO - Symbol=BTCUSDT, Side=BUY, Type=MARKET, Quantity=0.001, Price=None
+2026-03-13 14:41:51,015 - INFO - Response: {'code': -4164, 'msg': "Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-03-13 15:00:07,965 - INFO - Sending order request
+2026-03-13 15:00:07,965 - INFO - Symbol=BTCUSDT, Side=BUY, Type=MARKET, Quantity=0.001, Price=None
+2026-03-13 15:00:08,439 - INFO - Response: {'code': -4164, 'msg': "Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-03-13 15:03:45,861 - INFO - Sending order request
+2026-03-13 15:03:45,861 - INFO - Symbol=BTCUSDT, Side=BUY, Type=MARKET, Quantity=0.005, Price=None
+2026-03-13 15:03:46,336 - INFO - Response: {'orderId': 12785400214, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'XgLTtXYkSeVGoONcQoDFmo', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.005', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773394426556}
+2026-03-13 15:04:26,938 - INFO - Sending order request
+2026-03-13 15:04:26,938 - INFO - Symbol=BTCUSDT, Side=BUY, Type=LIMIT, Quantity=0.005, Price=55000
+2026-03-13 15:04:27,378 - INFO - Response: {'orderId': 12785409878, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'yo8HWeszfkgp5EjfdmFFtZ', 'price': '55000.00', 'avgPrice': '0.00', 'origQty': '0.005', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773394467635}
